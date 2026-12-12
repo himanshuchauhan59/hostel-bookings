@@ -1,0 +1,1215 @@
+import { Hostel } from '../types/hostel';
+
+export const HOSTELS_DATA: Hostel[] = [
+  {
+    id: 'hostel-1',
+    slug: 'wandernest',
+    name: 'WanderNest Hostel',
+    city: 'Manali',
+    state: 'Himachal Pradesh',
+    location: 'Old Manali, Himachal Pradesh',
+    category: 'Mountain & Riverside',
+    tagline: 'Riverside tranquility, apple orchards, and acoustic mountain tales',
+    shortDescription: 'Perched along the rushing Manalsu river in Old Manali, surrounded by apple orchards, cozy cedar wood lounges, and panoramic pine valley views.',
+    fullDescription: [
+      'Tucked away past the historic Old Manali wooden bridge, WanderNest is a soulful mountain sanctuary designed for travellers, remote creators, and wanderers who appreciate slower, richer journeys.',
+      'Our property blends traditional Himachali Kath-Kuni cedar architecture with minimalist Scandinavian aesthetics. Wake up to the murmur of glacial water, work with fiber-speed internet in our sunlight-drenched glasshouse cafe, and spend evenings around a crackling riverbank bonfire with international backpackers sharing mountain folklore.',
+      'Whether you are resting after a high-altitude Himalayan trek or settling in for a month-long creative workation, WanderNest offers comfortable ergonomic bedding, hand-brewed mountain filter coffee, and an open community vibe where strangers effortlessly become lifelong expedition friends.'
+    ],
+    coverImage: 'https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?auto=format&fit=crop&w=1200&q=80',
+    heroImage: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1920&q=80',
+    rating: 4.92,
+    reviewCount: 428,
+    startingPrice: 549,
+    currency: '₹',
+    phone: '+91 98765 43210',
+    whatsappNumber: '919876543210',
+    email: 'hello@wandernesthostel.com',
+    address: 'Clubhouse Road, Near Old Manali Suspension Bridge, Old Manali, Himachal Pradesh 175131',
+    checkInTime: '01:00 PM',
+    checkOutTime: '11:00 AM',
+    googleMapsUrl: 'https://maps.google.com/?q=Old+Manali+Himachal+Pradesh',
+    vibeBadges: ['Riverside Chill', 'Fiber Workation', 'Acoustic Jams', 'Orchard Walks'],
+    amenities: [
+      { id: 'wifi', label: '150 Mbps Fiber Wi-Fi', iconName: 'Wifi', highlight: true },
+      { id: 'cafe', label: 'Artisanal Riverside Cafe', iconName: 'Coffee', highlight: true },
+      { id: 'bonfire', label: 'Nightly Bonfire Pit', iconName: 'Flame', highlight: true },
+      { id: 'work', label: 'Co-Working Lounges', iconName: 'Laptop', highlight: true },
+      { id: 'hotwater', label: '24/7 Geyser Hot Water', iconName: 'ShowerHead' },
+      { id: 'lockers', label: 'Secure Digital Lockers', iconName: 'Lock' },
+      { id: 'laundry', label: 'Self-Serve Laundry', iconName: 'Shirt' },
+      { id: 'games', label: 'Board Games & Library', iconName: 'Gamepad2' },
+      { id: 'rooftop', label: 'Mountain Panorama Deck', iconName: 'Sun' },
+      { id: 'power', label: 'Full Power Backup', iconName: 'Zap' },
+    ],
+    rooms: [
+      {
+        id: 'wn-room-1',
+        name: '4-Bed Mixed Riverside Dorm',
+        type: 'dorm',
+        capacity: '4 Guests',
+        beds: '4 Custom Teak Pod Bunks',
+        pricePerNight: 549,
+        description: 'Sound-insulated wooden pod bunks facing the Manalsu stream. Features plush memory foam mattresses, privacy blackout curtains, warm reading lights, and lockable luggage bays.',
+        image: 'https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=800&q=80',
+        amenities: ['River-Facing Balcony', 'Individual Reading Light & Dual Socket', 'Private Metal Locker', 'Attached Bathroom with Geyser', 'High-Speed Wi-Fi'],
+        isPopular: true
+      },
+      {
+        id: 'wn-room-2',
+        name: '6-Bed Mixed Backpacker Dorm',
+        type: 'dorm',
+        capacity: '6 Guests',
+        beds: '6 Sturdy Pod Bunks',
+        pricePerNight: 449,
+        description: 'Vibrant and spacious social dormitory built with pine timber. Designed for budget backpackers who love exchanging trek tips and meeting fellow adventurers.',
+        image: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Individual Privacy Curtains', 'USB Charging Port', 'Attached Washroom', 'Daily Housekeeping', 'Under-bed Storage'],
+      },
+      {
+        id: 'wn-room-3',
+        name: '4-Bed Female Sanctuary Dorm',
+        type: 'dorm',
+        capacity: '4 Female Guests',
+        beds: '4 Boutique Bunk Pods',
+        pricePerNight: 599,
+        description: 'A thoughtfully curated sanctuary dedicated exclusively to female solo travellers. Features full-length vanity mirrors, premium organic bath amenities, and an intimate floral balcony.',
+        image: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Female-Only Access', 'Ensuite Powder Room', 'Full-Length Mirror & Hairdryer', 'Apple Orchard Balcony', 'Secure Keycard Access'],
+        isPopular: true
+      },
+      {
+        id: 'wn-room-4',
+        name: 'Deluxe Pine Mountain Suite',
+        type: 'private',
+        capacity: '2 Guests',
+        beds: '1 King Size Teak Bed',
+        pricePerNight: 2199,
+        description: 'A romantic haven crafted entirely with aromatic deodar cedar. Boasts 180-degree panoramic views of snow-dusted Himalayan ridges, private sit-out deck, and French press coffee station.',
+        image: 'https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Private Mountain Balcony', 'Ensuite Bathroom with Rain Shower', 'Work Desk & High-Speed Wi-Fi', 'Kettle & Artisanal Tea Selection', 'Room Heating Option'],
+      },
+      {
+        id: 'wn-room-5',
+        name: 'Attic Stargazer Loft',
+        type: 'private',
+        capacity: '2-3 Guests',
+        beds: '1 Queen Bed + 1 Daybed',
+        pricePerNight: 2799,
+        description: 'Cozy sloping-roof attic suite with tempered glass skylight directly above the bed. Ideal for couples and digital nomads seeking peaceful seclusion and starlit night skies.',
+        image: 'https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Glass Ceiling Skylight', 'Panoramic Pine Valley Vista', 'Plush Sofa Seating Area', 'Fast Wi-Fi & Dedicated Desk', 'Complimentary Breakfast'],
+      }
+    ],
+    experiences: [
+      {
+        id: 'wn-exp-1',
+        title: 'Jogini Falls Sunrise Hike',
+        description: 'Guided morning forest trek through cedar woods, crossing apple orchards to reach the cascading sacred Jogini falls with fresh masala chai.',
+        duration: '3.5 Hours',
+        image: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=600&q=80',
+        tag: 'Most Popular'
+      },
+      {
+        id: 'wn-exp-2',
+        title: 'Riverside Acoustic Jam & BBQ',
+        description: 'Nightly gathering by our stone fire pit right next to the river with live acoustic guitar sets, grilled skewers, and mountain stories.',
+        duration: 'Every Evening',
+        image: 'https://images.unsplash.com/photo-1510312305653-8ed496efae75?auto=format&fit=crop&w=600&q=80',
+        tag: 'Community'
+      },
+      {
+        id: 'wn-exp-3',
+        title: 'Solang Valley Paragliding Expedition',
+        description: 'Tandem paragliding glide above the breathtaking alpine meadows of Solang with certified pilots and GoPro video footage included.',
+        duration: 'Half Day',
+        image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80',
+        tag: 'Adventure'
+      },
+      {
+        id: 'wn-exp-4',
+        title: 'Apple Orchard Sketching & Coffee',
+        description: 'Slow afternoon creative session in the organic orchards behind the hostel with watercolor supplies and locally roasted pour-overs.',
+        duration: '2 Hours',
+        image: 'https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=600&q=80',
+        tag: 'Relaxation'
+      }
+    ],
+    gallery: [
+      { id: 'g1', url: 'https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?auto=format&fit=crop&w=1200&q=80', title: 'Hostel Exterior & Mountain Backdrop', category: 'exterior' },
+      { id: 'g2', url: 'https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=1200&q=80', title: 'Spacious Wooden Dormitory', category: 'rooms' },
+      { id: 'g3', url: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80', title: 'Riverside Glasshouse Cafe', category: 'cafe' },
+      { id: 'g4', url: 'https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1200&q=80', title: 'Deluxe Private Mountain Room', category: 'rooms' },
+      { id: 'g5', url: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80', title: 'Co-Working & Creative Lounge', category: 'common' },
+      { id: 'g6', url: 'https://images.unsplash.com/photo-1510312305653-8ed496efae75?auto=format&fit=crop&w=1200&q=80', title: 'Evening Bonfire & Acoustic Jam', category: 'activities' },
+      { id: 'g7', url: 'https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=1200&q=80', title: 'Attic Stargazer Loft', category: 'rooms' },
+      { id: 'g8', url: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80', title: 'Manalsu River & Valley View', category: 'exterior' },
+    ],
+    nearbyAttractions: [
+      { name: 'Old Manali Cafe Lane', distance: '350m', description: 'Vibrant lane of live music bistros and bakeries' },
+      { name: 'Manu Temple', distance: '750m', description: 'Historic pagoda-style stone temple overlooking the valley' },
+      { name: 'Hadimba Devi Temple', distance: '1.4 km', description: 'Centuries-old wooden sanctuary in sacred cedar forest' },
+      { name: 'Jogini Waterfalls', distance: '3.8 km', description: 'Picturesque waterfall trek starting from Vashisht' },
+    ]
+  },
+  {
+    id: 'hostel-2',
+    slug: 'nomad-house',
+    name: 'Nomad House',
+    city: 'Rishikesh',
+    state: 'Uttarakhand',
+    location: 'Tapovan, Rishikesh, Uttarakhand',
+    category: 'Yoga & River Retreat',
+    tagline: 'Spiritual rhythms, Ganga views, and creative workation community',
+    shortDescription: 'Perched in peaceful Upper Tapovan, overlooking the emerald Ganges river bend and Himalayan foothills. Boasts sunrise yoga terraces, kombucha cafe, and high-speed nomad work hubs.',
+    fullDescription: [
+      'Nomad House was born for conscious travellers, creators, and yogis who want the electric energy of Rishikesh without the traffic buzz.',
+      'Our boutique property sits high up in Tapovan with uninterrupted vistas of the sacred Ganga river canyon. Begin mornings on our teak rooftop with Ashtanga yoga as temple bells echo in the breeze. Spend productive work days in our high-speed co-working conservatory with cold-brew coffee and vegan bowls.',
+      'Evenings bring community sunset walks down to the riverbank for the sacred Ganga Aarti, live sitar sessions, and conversations that stretch into warm starry nights.'
+    ],
+    coverImage: 'https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=1200&q=80',
+    heroImage: 'https://images.unsplash.com/photo-1506197603052-3cc9c3a201bd?auto=format&fit=crop&w=1920&q=80',
+    rating: 4.89,
+    reviewCount: 382,
+    startingPrice: 499,
+    currency: '₹',
+    phone: '+91 12345 67890',
+    whatsappNumber: '911234567890',
+    email: 'stay@example.com',
+    address: 'Upper Tapovan, Behind Secret Waterfall Road, Rishikesh, Uttarakhand 249192',
+    checkInTime: '01:00 PM',
+    checkOutTime: '11:00 AM',
+    googleMapsUrl: 'https://maps.google.com/?q=Tapovan+Rishikesh',
+    vibeBadges: ['Sunrise Yoga', 'Ganga Views', 'Cold-Brew Cafe', 'Nomad Hub'],
+    amenities: [
+      { id: 'wifi', label: '200 Mbps Dual Fiber', iconName: 'Wifi', highlight: true },
+      { id: 'yoga', label: 'Rooftop Yoga Shala', iconName: 'Sparkles', highlight: true },
+      { id: 'cafe', label: 'Artisanal Vegan Cafe', iconName: 'Coffee', highlight: true },
+      { id: 'work', label: 'Quiet Co-Working Space', iconName: 'Laptop', highlight: true },
+      { id: 'ac', label: 'Air Conditioned Rooms', iconName: 'Wind' },
+      { id: 'hotwater', label: '24/7 Hot Showers', iconName: 'ShowerHead' },
+      { id: 'lockers', label: 'Electronic Keypad Lockers', iconName: 'Lock' },
+      { id: 'library', label: 'Philosophy & Travel Library', iconName: 'BookOpen' },
+      { id: 'laundry', label: 'Express Laundry Service', iconName: 'Shirt' },
+      { id: 'power', label: 'Solar & Generator Backup', iconName: 'Zap' },
+    ],
+    rooms: [
+      {
+        id: 'nh-room-1',
+        name: '6-Bed Mixed Ganges View Dorm',
+        type: 'dorm',
+        capacity: '6 Guests',
+        beds: '6 Teak Wood Pods',
+        pricePerNight: 499,
+        description: 'Wake up to morning mist rising over the Ganga river canyon. Pods feature noise-dampening bamboo felt, dimmable amber reading lamps, and personal lockable drawers.',
+        image: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Ganges River View Balcony', 'Individual Pod Curtains', 'Air Conditioning & Ceiling Fan', 'Attached Shower Room', 'Universal Power Outlets'],
+        isPopular: true
+      },
+      {
+        id: 'nh-room-2',
+        name: '4-Bed Female Zen Dorm',
+        type: 'dorm',
+        capacity: '4 Female Guests',
+        beds: '4 Minimalist Pods',
+        pricePerNight: 579,
+        description: 'A serene haven designed for female travellers seeking peace and security. Features organic cotton linens, private changing nook, and essential oil diffusers.',
+        image: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Private Keycard Access', 'Vanity Mirror & Organic Toiletries', 'Terrace Access', 'Luggage Lockers', 'Air Conditioned'],
+      },
+      {
+        id: 'nh-room-3',
+        name: 'Private River Breeze Suite',
+        type: 'private',
+        capacity: '2 Guests',
+        beds: '1 Queen Bed',
+        pricePerNight: 1999,
+        description: 'Spacious private retreat with floor-to-ceiling glass sliding doors opening onto a private balcony overlooking the river and green Himalayan valley.',
+        image: 'https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Private Panorama Balcony', 'Work Desk & Ergonomic Chair', 'Rainfall Shower & Hot Water', 'Daily Housekeeping', 'Electric Kettle'],
+        isPopular: true
+      },
+      {
+        id: 'nh-room-4',
+        name: 'Bohemian Garden Studio',
+        type: 'private',
+        capacity: '2-3 Guests',
+        beds: '1 King Bed + Daybed',
+        pricePerNight: 2499,
+        description: 'Charming ground-floor retreat opening into our private courtyard herb garden. Features handmade cane furniture, kitchenette, and open-air shower.',
+        image: 'https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Direct Garden Courtyard Access', 'Private Kitchenette', 'Work Desk & Fast Fiber', 'Outdoor Rain Shower', 'Complimentary Breakfast'],
+      }
+    ],
+    experiences: [
+      {
+        id: 'nh-exp-1',
+        title: 'Rooftop Ashtanga Sunrise Yoga',
+        description: 'Invigorating 75-minute morning flow led by certified Himalayan yoga masters as the dawn colors bathe the river valley.',
+        duration: 'Daily at 7:00 AM',
+        image: 'https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=600&q=80',
+        tag: 'Daily Free'
+      },
+      {
+        id: 'nh-exp-2',
+        title: 'Secret Waterfall Forest Trail',
+        description: 'Off-the-beaten-path guided hike through mountain streams to a secluded jungle waterfall pool perfect for a crisp swim.',
+        duration: '3 Hours',
+        image: 'https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=600&q=80',
+        tag: 'Adventure'
+      },
+      {
+        id: 'nh-exp-3',
+        title: 'White Water Rafting on the Ganga',
+        description: 'Exhilarating 16 km Grade III/IV river rafting expedition through rapids like Three Blind Mice and Roller Coaster with professional guides.',
+        duration: 'Half Day',
+        image: 'https://images.unsplash.com/photo-1530866495561-507c9faab2ed?auto=format&fit=crop&w=600&q=80',
+        tag: 'Thrill'
+      },
+      {
+        id: 'nh-exp-4',
+        title: 'Sunset Ganga Aarti & Singing Bowl',
+        description: 'Evening community walk down to the river ghat for candle prayer offerings followed by an immersive Tibetan sound bath.',
+        duration: '2 Hours',
+        image: 'https://images.unsplash.com/photo-1506197603052-3cc9c3a201bd?auto=format&fit=crop&w=600&q=80',
+        tag: 'Spiritual'
+      }
+    ],
+    gallery: [
+      { id: 'nhg1', url: 'https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=1200&q=80', title: 'Rooftop Yoga Shala at Sunrise', category: 'activities' },
+      { id: 'nhg2', url: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80', title: 'River View Teak Bunk Pods', category: 'rooms' },
+      { id: 'nhg3', url: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80', title: 'Nomad Workation & Sourdough Cafe', category: 'cafe' },
+      { id: 'nhg4', url: 'https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1200&q=80', title: 'Private River Breeze Suite', category: 'rooms' },
+      { id: 'nhg5', url: 'https://images.unsplash.com/photo-1506197603052-3cc9c3a201bd?auto=format&fit=crop&w=1200&q=80', title: 'Panoramic Ganges Canyon View', category: 'exterior' },
+      { id: 'nhg6', url: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80', title: 'Quiet Digital Nomad Co-Working', category: 'common' },
+    ],
+    nearbyAttractions: [
+      { name: 'Laxman Jhula & Suspension Bridge', distance: '1.1 km', description: 'Iconic pedestrian suspension bridge over the Ganges' },
+      { name: 'Secret Patna Waterfalls', distance: '2.5 km', description: 'Scenic jungle waterfall tucked deep into the forest' },
+      { name: 'Beatles Ashram (Chaurasi Kutia)', distance: '4.2 km', description: 'Legendary meditation domes covered in psychedelic graffiti' },
+      { name: 'Triveni Ghat Evening Aarti', distance: '5.0 km', description: 'Enchanting riverside prayer ceremony with oil lamps' },
+    ]
+  },
+  {
+    id: 'hostel-3',
+    slug: 'the-urban-backpacker',
+    name: 'The Urban Backpacker',
+    city: 'Jaipur',
+    state: 'Rajasthan',
+    location: 'Bani Park, Jaipur, Rajasthan',
+    category: 'Heritage & Culture',
+    tagline: 'Heritage courtyards, vibrant haveli art, and rooftop chai evenings',
+    shortDescription: 'A lovingly restored 85-year-old Rajasthani haveli in central Jaipur. Featuring hand-painted fresco courtyards, jharokha reading nooks, and rooftop sunset views over the Pink City.',
+    fullDescription: [
+      'The Urban Backpacker reimagines royal heritage for modern global travelers. Step beyond the brass-studded gateway into a serene courtyard shaded by neem and bougainvillea trees, far removed from the city rush.',
+      'Our rooms preserve arched sandstone doorways, traditional lime-plaster walls, and hand-blocked Jaipuri quilts, upgraded with orthopedic mattresses, powerful air-conditioning, and high-speed Wi-Fi.',
+      'From midnight bicycle tours through the illuminated city gates of the Old Pink City to rooftop pottery workshops and sunset masala chai over acoustic sitar jams, every moment here connects you to Rajasthan’s timeless spirit.'
+    ],
+    coverImage: 'https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=1200&q=80',
+    heroImage: 'https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=1920&q=80',
+    rating: 4.95,
+    reviewCount: 512,
+    startingPrice: 599,
+    currency: '₹',
+    phone: '+91 12345 12345',
+    whatsappNumber: '911234512345',
+    email: 'namaste@urbanbackpackerjaipur.com',
+    address: 'D-24, Shiv Marg, Near Collectrate Circle, Bani Park, Jaipur, Rajasthan 302016',
+    checkInTime: '01:00 PM',
+    checkOutTime: '11:00 AM',
+    googleMapsUrl: 'https://maps.google.com/?q=Bani+Park+Jaipur',
+    vibeBadges: ['Heritage Haveli', 'Rooftop Chai', 'Midnight Bike Tour', 'Fresco Art'],
+    amenities: [
+      { id: 'wifi', label: '100 Mbps Wi-Fi in all rooms', iconName: 'Wifi', highlight: true },
+      { id: 'rooftop', label: 'Sunset Rooftop Cafe & Bar', iconName: 'Coffee', highlight: true },
+      { id: 'ac', label: 'Silent Climate Control AC', iconName: 'Wind', highlight: true },
+      { id: 'courtyard', label: 'Heritage Garden Courtyard', iconName: 'Sun', highlight: true },
+      { id: 'hotwater', label: '24/7 Hot Showers', iconName: 'ShowerHead' },
+      { id: 'lockers', label: 'Oversized Backpack Lockers', iconName: 'Lock' },
+      { id: 'laundry', label: 'Same-day Laundry', iconName: 'Shirt' },
+      { id: 'games', label: 'Board Games & Carrom', iconName: 'Gamepad2' },
+      { id: 'tour', label: 'City Tours & Bike Rentals', iconName: 'Compass' },
+      { id: 'kitchen', label: 'Community Guest Kitchen', iconName: 'Utensils' },
+    ],
+    rooms: [
+      {
+        id: 'ub-room-1',
+        name: '6-Bed Mixed Haveli Dorm',
+        type: 'dorm',
+        capacity: '6 Guests',
+        beds: '6 Royal Wooden Bunks',
+        pricePerNight: 599,
+        description: 'High-ceiling heritage dormitory with hand-block printed cotton curtains, private reading lamps, charging sockets, and antique Rajasthani archways.',
+        image: 'https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Air Conditioned', 'Handmade Block-Print Linen', 'Individual Reading Lamp', 'Large Steel Under-Bed Locker', 'Attached Washroom'],
+        isPopular: true
+      },
+      {
+        id: 'ub-room-2',
+        name: '4-Bed Female Rose Dorm',
+        type: 'dorm',
+        capacity: '4 Female Guests',
+        beds: '4 Teak Wood Bunks',
+        pricePerNight: 649,
+        description: 'Charming pastel-toned sanctuary adorned with floral frescoes. Features dedicated dressing tables, lighted mirrors, and ensuite modern bathroom.',
+        image: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Female-Only Access', 'Vanity Mirror & Organic Toiletries', 'Attached Modern Bathroom', 'Keycard Entry', 'Climate Controlled AC'],
+      },
+      {
+        id: 'ub-room-3',
+        name: 'Maharaja Heritage Private Room',
+        type: 'private',
+        capacity: '2 Guests',
+        beds: '1 Carved Four-Poster King Bed',
+        pricePerNight: 2399,
+        description: 'Live like royalty in a historic haveli chamber featuring ornate carved wooden columns, stained glass fanlights, vintage writing desk, and marble bathroom.',
+        image: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Four-Poster King Bed', 'Private Jharokha (Bay Window)', 'Marble Ensuite with Rain Shower', 'Tea & Coffee Bar', 'Smart TV with Streaming'],
+        isPopular: true
+      },
+      {
+        id: 'ub-room-4',
+        name: 'Courtyard Garden Suite',
+        type: 'private',
+        capacity: '2-3 Guests',
+        beds: '1 King Bed + 1 Daybed',
+        pricePerNight: 2999,
+        description: 'Ground-floor heritage suite opening directly onto our fountain courtyard. Features private outdoor patio seating under fragrant jasmine creepers.',
+        image: 'https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Private Courtyard Patio', 'Hand-Crafted Rosewood Furniture', 'Spacious Dressing Area', 'High-Speed Fiber Wi-Fi', 'Complimentary Royal Breakfast'],
+      }
+    ],
+    experiences: [
+      {
+        id: 'ub-exp-1',
+        title: 'Pink City Midnight Cycling Tour',
+        description: 'Glide past the moonlit Hawa Mahal, Jal Mahal, and ancient bazaar alleyways while the city sleeps in serene peace.',
+        duration: '2.5 Hours (10:30 PM)',
+        image: 'https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=600&q=80',
+        tag: 'Guest Favorite'
+      },
+      {
+        id: 'ub-exp-2',
+        title: 'Rooftop Rajasthani Cooking & Chai',
+        description: 'Hands-on culinary class teaching you how to prepare authentic ker sangri, dal baati, and saffron chai with our in-house chef.',
+        duration: '3 Hours',
+        image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80',
+        tag: 'Culinary'
+      },
+      {
+        id: 'ub-exp-3',
+        title: 'Sanganer Block-Printing Workshop',
+        description: 'Visit a traditional artisan workshop and print your own custom scarf using century-old hand-carved teak wood blocks.',
+        duration: 'Half Day',
+        image: 'https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=600&q=80',
+        tag: 'Craft'
+      },
+      {
+        id: 'ub-exp-4',
+        title: 'Nahargarh Fort Sunset Trek & Beer',
+        description: 'Climb up the Aravali ridges to Nahargarh ramparts to witness Jaipur’s horizon ignite in fiery golden and crimson hues.',
+        duration: '3 Hours',
+        image: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80',
+        tag: 'Views'
+      }
+    ],
+    gallery: [
+      { id: 'ubg1', url: 'https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=1200&q=80', title: 'Restored Haveli Courtyard', category: 'exterior' },
+      { id: 'ubg2', url: 'https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=1200&q=80', title: 'Rooftop Sunset Lounge', category: 'cafe' },
+      { id: 'ubg3', url: 'https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=1200&q=80', title: 'High-Ceiling Heritage Dorms', category: 'rooms' },
+      { id: 'ubg4', url: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80', title: 'Maharaja Heritage Suite', category: 'rooms' },
+      { id: 'ubg5', url: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80', title: 'Library & Jharokha Reading Nook', category: 'common' },
+      { id: 'ubg6', url: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80', title: 'Evening Chai & Live Sitar Gathering', category: 'activities' },
+    ],
+    nearbyAttractions: [
+      { name: 'City Palace & Jantar Mantar', distance: '3.2 km', description: 'Royal royal residence and UNESCO astronomical observatory' },
+      { name: 'Hawa Mahal (Palace of Winds)', distance: '3.6 km', description: 'Iconic five-story pink sandstone facade with 953 jharokhas' },
+      { name: 'Albert Hall Museum', distance: '4.1 km', description: 'Stunning Indo-Saracenic museum in Ram Niwas Garden' },
+      { name: 'Amer Fort & Maota Lake', distance: '11 km', description: 'Grand hilltop fortress with the famous Sheesh Mahal' },
+    ]
+  },
+  {
+    id: 'hostel-4',
+    slug: 'mountain-soul-stay',
+    name: 'Mountain Soul Stay',
+    city: 'Kasol',
+    state: 'Himachal Pradesh',
+    location: 'Chalal Trail, Kasol, Parvati Valley',
+    category: 'Mountain & Riverside',
+    tagline: 'Parvati river soundscapes, cedar pine aromas, and bohemian travelers',
+    shortDescription: 'Nestled across the wooden suspension bridge on the peaceful Chalal trail in Kasol. A cozy pine wood sanctuary with river hammocks, stone wood-fired pizza ovens, and stargazing lawns.',
+    fullDescription: [
+      'Mountain Soul Stay is your doorway to the raw magic of Parvati Valley. Located on the car-free forest path toward Chalal village, you leave the road noise behind and step into pure alpine serenity.',
+      'Our lodge is built from local riverstone and aged deodar timber. Spend leisurely afternoons rocking in hammocks beneath towering pine trees, listening to the roar of the Parvati river, and savoring freshly baked wood-fired pizzas from our garden oven.',
+      'Whether you are preparing to trek up to Kheerganga, exploring ancient Tosh and Grahan villages, or simply seeking a digital detox amidst mountain mist, Mountain Soul Stay wraps you in warmth and mountain magic.'
+    ],
+    coverImage: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80',
+    heroImage: 'https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1920&q=80',
+    rating: 4.88,
+    reviewCount: 310,
+    startingPrice: 499,
+    currency: '₹',
+    phone: '+91 98765 43213',
+    whatsappNumber: '919876543213',
+    email: 'kasol@mountainsoulstay.com',
+    address: 'Across the Parvati Suspension Bridge, Chalal Trail, Kasol, Himachal Pradesh 175105',
+    checkInTime: '01:00 PM',
+    checkOutTime: '10:30 AM',
+    googleMapsUrl: 'https://maps.google.com/?q=Chalal+Kasol+Himachal+Pradesh',
+    vibeBadges: ['River Trail', 'Wood-Fired Pizza', 'Bonfire Nights', 'Trek Hub'],
+    amenities: [
+      { id: 'wifi', label: 'Starlink High-Speed Wi-Fi', iconName: 'Wifi', highlight: true },
+      { id: 'cafe', label: 'Wood-Fired Pizzeria & Cafe', iconName: 'Coffee', highlight: true },
+      { id: 'bonfire', label: 'Nightly Parvati Bonfire', iconName: 'Flame', highlight: true },
+      { id: 'garden', label: 'Forest Hammock Garden', iconName: 'Sun', highlight: true },
+      { id: 'hotwater', label: '24/7 Geyser Hot Water', iconName: 'ShowerHead' },
+      { id: 'lockers', label: 'Secure Luggage Lockers', iconName: 'Lock' },
+      { id: 'trekgear', label: 'Trekking Gear & Pole Rental', iconName: 'Compass' },
+      { id: 'library', label: 'Vinyl Records & Books', iconName: 'BookOpen' },
+      { id: 'pets', label: 'Pet Friendly Campus', iconName: 'Heart' },
+      { id: 'power', label: 'Dedicated Generator Backup', iconName: 'Zap' },
+    ],
+    rooms: [
+      {
+        id: 'ms-room-1',
+        name: '6-Bed Cedar River Dorm',
+        type: 'dorm',
+        capacity: '6 Guests',
+        beds: '6 Handcrafted Cedar Bunks',
+        pricePerNight: 499,
+        description: 'Wake to pine scent and river murmur. Sturdy wooden bunk beds with thick thermal duvets, personal lockers, and mountain valley views.',
+        image: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Parvati River View', 'Warm Fleece Quilts', 'Individual Reading Lamp', 'Underbed Lockable Trunk', 'Geyser Hot Showers'],
+        isPopular: true
+      },
+      {
+        id: 'ms-room-2',
+        name: '4-Bed Alpine Valley Dorm',
+        type: 'dorm',
+        capacity: '4 Guests',
+        beds: '4 Cozy Pine Pods',
+        pricePerNight: 549,
+        description: 'Intimate 4-bed dorm with privacy screens and French windows looking into the deodar forest. Perfect for groups of friends and solo explorers.',
+        image: 'https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Forest Facing Window', 'Personal Power Ports', 'Ensuite Bathroom', 'Daily Cleaning', 'High-Speed Wi-Fi'],
+      },
+      {
+        id: 'ms-room-3',
+        name: 'Riverside Wooden Cottage Room',
+        type: 'private',
+        capacity: '2 Guests',
+        beds: '1 Queen Bed',
+        pricePerNight: 1899,
+        description: 'Charming standalone wooden cabin steps from the riverbank. Includes a private wood-paneled porch, hot kettle, and panoramic mountain vista.',
+        image: 'https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Private Riverside Porch', 'Ensuite with Hot Shower', 'Cozy Electric Blanket', 'Work Desk & Fast Wi-Fi', 'Breakfast Included'],
+        isPopular: true
+      },
+      {
+        id: 'ms-room-4',
+        name: 'Pine Valley Luxury Suite',
+        type: 'private',
+        capacity: '2-3 Guests',
+        beds: '1 King Bed + 1 Daybed',
+        pricePerNight: 2499,
+        description: 'Our premier chalet room with wrap-around glass windows framing pine ridges and snow peaks. Includes private fireplace and artisanal tea selection.',
+        image: 'https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Panoramic 270° Mountain View', 'Private Fireplace & Heater', 'Living Area with Daybed', 'Complimentary Breakfast', 'Luggage Porter Service'],
+      }
+    ],
+    experiences: [
+      {
+        id: 'ms-exp-1',
+        title: 'Kheerganga Trek Briefing & Gear Rental',
+        description: 'Complete trail orientation, route mapping, and rental of lightweight trekking poles, ponchos, and backpacks.',
+        duration: 'Daily at 6:00 PM',
+        image: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=600&q=80',
+        tag: 'Trekking'
+      },
+      {
+        id: 'ms-exp-2',
+        title: 'Chalal Forest & Suspension Bridge Walk',
+        description: 'Guided afternoon stroll exploring quiet apple villages, fairy ponds, and artisan cafes tucked into the pine woods.',
+        duration: '2 Hours',
+        image: 'https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=600&q=80',
+        tag: 'Nature'
+      },
+      {
+        id: 'ms-exp-3',
+        title: 'Riverside Wood-Fired Pizza Workshop',
+        description: 'Roll your own dough, choose fresh herbs, and bake gourmet sourdough pizzas in our outdoor riverside brick oven.',
+        duration: '2.5 Hours',
+        image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80',
+        tag: 'Foodie'
+      },
+      {
+        id: 'ms-exp-4',
+        title: 'Parvati Valley Stargazing & Acoustic Night',
+        description: 'Nightly gathering around the stone fire pit with celestial telescope viewing and unplugged guitar jams.',
+        duration: 'Every Evening',
+        image: 'https://images.unsplash.com/photo-1510312305653-8ed496efae75?auto=format&fit=crop&w=600&q=80',
+        tag: 'Nightlife'
+      }
+    ],
+    gallery: [
+      { id: 'msg1', url: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80', title: 'Mountain Setting & Pine Forest', category: 'exterior' },
+      { id: 'msg2', url: 'https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=80', title: 'Starlit Mountain Valley', category: 'exterior' },
+      { id: 'msg3', url: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80', title: 'Rustic Cedar Bunk Dormitory', category: 'rooms' },
+      { id: 'msg4', url: 'https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=1200&q=80', title: 'Riverside Wooden Cottage', category: 'rooms' },
+      { id: 'msg5', url: 'https://images.unsplash.com/photo-1510312305653-8ed496efae75?auto=format&fit=crop&w=1200&q=80', title: 'Garden Bonfire & Hammocks', category: 'common' },
+      { id: 'msg6', url: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80', title: 'Wood-Fired Pizza Cafe', category: 'cafe' },
+    ],
+    nearbyAttractions: [
+      { name: 'Chalal Village & Cafe Trail', distance: '600m', description: 'Tranquil village famous for psychedelic cafes and peaceful trails' },
+      { name: 'Kasol Market & German Bakery', distance: '900m', description: 'Bustling town center with bakeries and travel gear' },
+      { name: 'Manikaran Sahib Gurudwara & Hot Springs', distance: '4.5 km', description: 'Revered spiritual pilgrimage with natural thermal sulfur pools' },
+      { name: 'Tosh Mountain Village', distance: '18 km', description: 'Scenic village at the end of the road offering surreal peaks' },
+    ]
+  },
+  {
+    id: 'hostel-5',
+    slug: 'coastal-tribe',
+    name: 'Coastal Tribe Hostel',
+    city: 'Goa',
+    state: 'Goa',
+    location: 'Anjuna Beach, North Goa',
+    category: 'Beach & Coastal',
+    tagline: 'Sun-drenched palms, Portuguese veranda, and sunset beach walks',
+    shortDescription: 'A restored 1920s Indo-Portuguese heritage estate nestled in coconut groves just 4 minutes walk from Anjuna Beach. Features a turquoise plunge pool, open-air garden bar, and sunset patio.',
+    fullDescription: [
+      'Coastal Tribe is a tropical haven where bohemian coastal living meets warm Portuguese hospitality. Shaded by swaying palms and flowering frangipani, our heritage estate lets you experience the true, authentic soul of North Goa.',
+      'Spend sunny mornings reading on our shaded veranda daybeds, take a dip in our palm-fringed plunge pool, or work on high-speed fiber under the garden canopy. Our baristas serve freshly roasted Goan specialty coffee and chilled tropical smoothies.',
+      'As golden hour approaches, stroll down the beach trail for breathtaking Arabian Sea sunsets, then return to our fairy-lit garden for acoustic reggae sessions, craft cocktails, and community dinners under the stars.'
+    ],
+    coverImage: 'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1200&q=80',
+    heroImage: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=80',
+    rating: 4.91,
+    reviewCount: 468,
+    startingPrice: 699,
+    currency: '₹',
+    phone: '+91 98765 43214',
+    whatsappNumber: '919876543214',
+    email: 'stay@coastaltribegoa.com',
+    address: 'Near German Bakery, Monteiro Vaddo, Anjuna Beach, Goa 403509',
+    checkInTime: '02:00 PM',
+    checkOutTime: '11:00 AM',
+    googleMapsUrl: 'https://maps.google.com/?q=Anjuna+Beach+Goa',
+    vibeBadges: ['Plunge Pool', '4 Min to Beach', 'Garden Bar', 'Indo-Portuguese'],
+    amenities: [
+      { id: 'pool', label: 'Tropical Plunge Pool', iconName: 'Waves', highlight: true },
+      { id: 'wifi', label: '150 Mbps Wi-Fi in pool & garden', iconName: 'Wifi', highlight: true },
+      { id: 'bar', label: 'Garden Bar & Micro-Kitchen', iconName: 'Coffee', highlight: true },
+      { id: 'beach', label: '4-Min Walk to Anjuna Beach', iconName: 'Sun', highlight: true },
+      { id: 'ac', label: 'Full Air Conditioning', iconName: 'Wind' },
+      { id: 'lockers', label: 'Secure Digital Lockers', iconName: 'Lock' },
+      { id: 'scooter', label: 'Scooter & Surfboard Rental', iconName: 'Compass' },
+      { id: 'laundry', label: 'Quick Laundry Service', iconName: 'Shirt' },
+      { id: 'games', label: 'Pool Table & Board Games', iconName: 'Gamepad2' },
+      { id: 'power', label: '24/7 Silent Power Backup', iconName: 'Zap' },
+    ],
+    rooms: [
+      {
+        id: 'ct-room-1',
+        name: '8-Bed Mixed Palm Dorm',
+        type: 'dorm',
+        capacity: '8 Guests',
+        beds: '8 Pod Bunks with Curtains',
+        pricePerNight: 699,
+        description: 'Breezy air-conditioned dorm with custom teak pods, individual blackout curtains, dual charging points, reading lamps, and personal luggage storage.',
+        image: 'https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Poolside Access', 'Full Air Conditioning', 'Privacy Blackout Curtains', 'Secure Digital Locker', 'Daily Housekeeping'],
+        isPopular: true
+      },
+      {
+        id: 'ct-room-2',
+        name: '4-Bed Female Tropic Dorm',
+        type: 'dorm',
+        capacity: '4 Female Guests',
+        beds: '4 Boutique Pod Bunks',
+        pricePerNight: 749,
+        description: 'A stylish, serene space reserved exclusively for women travellers. Features vanity mirror tables, organic shampoo dispensers, and garden balcony.',
+        image: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Female-Only Access', 'Private Garden Balcony', 'Full-Length Mirror & Vanity Area', 'Air Conditioned', 'Keycard Security'],
+      },
+      {
+        id: 'ct-room-3',
+        name: 'Portuguese Veranda Private Room',
+        type: 'private',
+        capacity: '2 Guests',
+        beds: '1 King Bed',
+        pricePerNight: 2499,
+        description: 'Authentic heritage private bedroom featuring handcrafted Azulejo tile flooring, antique rosewood armoire, private sit-out veranda, and garden view.',
+        image: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Private Portuguese Veranda', 'King Size Memory Foam Bed', 'Ensuite Bathroom with Rain Shower', 'Work Desk & Fast Wi-Fi', 'Breakfast Included'],
+        isPopular: true
+      },
+      {
+        id: 'ct-room-4',
+        name: 'Poolside Villa Suite',
+        type: 'private',
+        capacity: '2-3 Guests',
+        beds: '1 King Bed + 1 Daybed',
+        pricePerNight: 3299,
+        description: 'Step directly from your private terrace into the turquoise pool. Features spacious lounge area, open-concept tropical bathroom, and mini bar.',
+        image: 'https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Direct Pool Deck Access', 'Open-Air Tropical Rain Shower', 'Lounge Seating & Mini Bar', 'Smart TV with Netflix', 'Complimentary Breakfast & Drinks'],
+      }
+    ],
+    experiences: [
+      {
+        id: 'ct-exp-1',
+        title: 'Secret Sunset Cliff Walk & Drinks',
+        description: 'Follow our local guide through coastal paths to secluded red cliffs overlooking the Arabian Sea for sunset beers and snacks.',
+        duration: '2 Hours (5:00 PM)',
+        image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80',
+        tag: 'Sunset Vibes'
+      },
+      {
+        id: 'ct-exp-2',
+        title: 'Beginner Surf & Stand-Up Paddle Session',
+        description: 'Catch your first waves at Morjim with ISA-certified instructors and top-tier soft-top surfboards.',
+        duration: '2.5 Hours',
+        image: 'https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=600&q=80',
+        tag: 'Water Sports'
+      },
+      {
+        id: 'ct-exp-3',
+        title: 'Chapora River Kayak & Mangrove Safari',
+        description: 'Glide through calm backwaters, spotting kingfishers, otters, and lush tropical mangroves during high tide.',
+        duration: '3 Hours',
+        image: 'https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=600&q=80',
+        tag: 'Eco Trail'
+      },
+      {
+        id: 'ct-exp-4',
+        title: 'Garden BBQ & Reggae Acoustic Night',
+        description: 'Weekly community barbecue with freshly grilled seafood and paneer skewers, tropical punch, and live acoustic reggae.',
+        duration: 'Every Thursday & Saturday',
+        image: 'https://images.unsplash.com/photo-1510312305653-8ed496efae75?auto=format&fit=crop&w=600&q=80',
+        tag: 'Party & Dine'
+      }
+    ],
+    gallery: [
+      { id: 'ctg1', url: 'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1200&q=80', title: 'Portuguese Villa & Coconut Palms', category: 'exterior' },
+      { id: 'ctg2', url: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80', title: 'Anjuna Beach Sunset Walk', category: 'activities' },
+      { id: 'ctg3', url: 'https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=1200&q=80', title: 'Teak Pod Dormitory', category: 'rooms' },
+      { id: 'ctg4', url: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80', title: 'Portuguese Veranda Suite', category: 'rooms' },
+      { id: 'ctg5', url: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80', title: 'Garden Bar & Poolside Lounge', category: 'cafe' },
+      { id: 'ctg6', url: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80', title: 'Co-Working & Pool Cabanas', category: 'common' },
+    ],
+    nearbyAttractions: [
+      { name: 'Anjuna Beach & Curlies Point', distance: '400m', description: 'Famous red rock beach with bustling shacks and sunsets' },
+      { name: 'Wednesday Anjuna Flea Market', distance: '850m', description: 'Legendary flea market with handicrafts, clothes, and music' },
+      { name: 'Chapora Fort (Dil Chahta Hai point)', distance: '3.2 km', description: 'Historic red laterite fort offering bird-eye ocean views' },
+      { name: 'Vagator Beach & Ozran Clifftops', distance: '2.8 km', description: 'Dramatic cliff beach lined with premier beach clubs' },
+    ]
+  },
+  {
+    id: 'hostel-6',
+    slug: 'the-social-stay',
+    name: 'The Social Stay',
+    city: 'Bangalore',
+    state: 'Karnataka',
+    location: 'Indiranagar, Bengaluru, Karnataka',
+    category: 'Urban & Workation',
+    tagline: 'Urban workation haven, specialty coffee bar, and indie creative community',
+    shortDescription: 'Located in the heartbeat of Indiranagar, Bengaluru. A stylish industrial-chic hostel with soundproof video call booths, 300 Mbps fiber, an artisanal micro-roastery, and weekend rooftop indie events.',
+    fullDescription: [
+      'The Social Stay is designed for tech founders, digital nomads, freelance creatives, and urban explorers who need both deep focus and a vibrant community in India’s Silicon Valley.',
+      'Our thoughtfully designed space features ergonomic Herman Miller chairs, soundproof phone booths for remote Zoom calls, ultra-high-speed fiber, and an in-house third-wave coffee roastery serving single-origin Karnataka brews.',
+      'Step outside into Bengaluru’s premier dining and nightlife district, or stay in for rooftop pitch nights, board game battles, and weekend microbrewery crawls with fellow creators.'
+    ],
+    coverImage: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80',
+    heroImage: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1920&q=80',
+    rating: 4.93,
+    reviewCount: 395,
+    startingPrice: 749,
+    currency: '₹',
+    phone: '+91 98765 43215',
+    whatsappNumber: '919876543215',
+    email: 'hi@thesocialstayblr.com',
+    address: '612, 12th Main Road, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560038',
+    checkInTime: '01:00 PM',
+    checkOutTime: '11:00 AM',
+    googleMapsUrl: 'https://maps.google.com/?q=Indiranagar+Bangalore',
+    vibeBadges: ['300 Mbps Fiber', 'Call Booths', 'Micro-Roastery', 'Tech & Nomad Hub'],
+    amenities: [
+      { id: 'wifi', label: '300 Mbps Redundant Fiber', iconName: 'Wifi', highlight: true },
+      { id: 'work', label: 'Soundproof Call Pods & Desks', iconName: 'Laptop', highlight: true },
+      { id: 'cafe', label: 'Third-Wave Coffee Bar', iconName: 'Coffee', highlight: true },
+      { id: 'ac', label: 'Central Air Conditioning', iconName: 'Wind', highlight: true },
+      { id: 'rooftop', label: 'Rooftop Community Turf', iconName: 'Sun' },
+      { id: 'lockers', label: 'Smart RFID Lockers', iconName: 'Lock' },
+      { id: 'hotwater', label: '24/7 Hot Showers', iconName: 'ShowerHead' },
+      { id: 'laundry', label: 'Commercial Washer & Dryer', iconName: 'Shirt' },
+      { id: 'kitchen', label: 'Fully Equipped Chef Kitchen', iconName: 'Utensils' },
+      { id: 'power', label: '100% Uninterrupted UPS Backup', iconName: 'Zap' },
+    ],
+    rooms: [
+      {
+        id: 'ss-room-1',
+        name: '6-Bed Tech-Ready Pod Dorm',
+        type: 'dorm',
+        capacity: '6 Guests',
+        beds: '6 Acoustic Noise-Dampened Pods',
+        pricePerNight: 749,
+        description: 'Engineered for productive remote workers. Custom acoustic pods with built-in laptop folding desks, universal multi-socket power strips, USB-C fast charging, and privacy blinds.',
+        image: 'https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Fold-Down Laptop Work Desk', 'Acoustic Sound Insulation', 'RFID Locker for 16-inch Laptops', 'Central AC', 'Attached Designer Bathroom'],
+        isPopular: true
+      },
+      {
+        id: 'ss-room-2',
+        name: '4-Bed Female Creator Dorm',
+        type: 'dorm',
+        capacity: '4 Female Guests',
+        beds: '4 Minimalist Pods',
+        pricePerNight: 799,
+        description: 'An elegant, quiet room dedicated to female professionals and creators. Features LED ring mirror station, premium organic skincare amenities, and private balcony.',
+        image: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Female-Only Access', 'Private Balcony', 'LED Vanity Mirror Station', 'Keycard Access Control', 'Climate Controlled AC'],
+      },
+      {
+        id: 'ss-room-3',
+        name: 'Executive Studio Private Room',
+        type: 'private',
+        capacity: '2 Guests',
+        beds: '1 King Bed',
+        pricePerNight: 2799,
+        description: 'A contemporary private suite featuring an ergonomic workstation with 27-inch 4K monitor connection, Herman Miller chair, king-size orthopedic bed, and rain shower.',
+        image: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Workstation with 4K Monitor Cable', 'Ergonomic Task Chair', 'High-Speed LAN & Wi-Fi', 'Rain Shower & Organic Toiletries', 'Specialty Coffee Voucher'],
+        isPopular: true
+      },
+      {
+        id: 'ss-room-4',
+        name: 'Penthouse Loft with Terrace',
+        type: 'private',
+        capacity: '2-3 Guests',
+        beds: '1 King Bed + 1 Sofa Bed',
+        pricePerNight: 3499,
+        description: 'Top-floor urban sanctuary with direct access to a private landscaped rooftop terrace overlooking Indiranagar’s greenery. Features lounge sofa, projector, and kitchen bar.',
+        image: 'https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Private Rooftop Terrace', 'HD Projector with Netflix', 'Kitchen Bar Counter', 'High-Speed Fiber (300 Mbps)', 'Complimentary Breakfast & Pour-Over Coffee'],
+      }
+    ],
+    experiences: [
+      {
+        id: 'ss-exp-1',
+        title: 'Indiranagar Microbrewery Crawl',
+        description: 'Guided weekend tasting tour through Bengaluru’s world-class craft breweries including Toit, Windmills, and Arbor.',
+        duration: '3.5 Hours (Friday 7:00 PM)',
+        image: 'https://images.unsplash.com/photo-1510312305653-8ed496efae75?auto=format&fit=crop&w=600&q=80',
+        tag: 'Nightlife'
+      },
+      {
+        id: 'ss-exp-2',
+        title: 'Tech Founder & Creator Pitch Session',
+        description: 'Casual bi-weekly rooftop gathering where digital nomads and startup builders share demos, get feedback, and network.',
+        duration: '2 Hours (Wednesdays)',
+        image: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=600&q=80',
+        tag: 'Networking'
+      },
+      {
+        id: 'ss-exp-3',
+        title: 'Cubbon Park Sunday Cycle & Filter Coffee',
+        description: 'Morning bicycle ride through the vehicle-free green canopies of Cubbon Park followed by traditional heritage filter coffee and dosas.',
+        duration: '3 Hours',
+        image: 'https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=600&q=80',
+        tag: 'Culture'
+      },
+      {
+        id: 'ss-exp-4',
+        title: 'Barista Cupping & Pour-Over Masterclass',
+        description: 'Learn to identify tasting notes in Indian estate coffees and master V60, Aeropress, and French press brewing techniques.',
+        duration: '1.5 Hours',
+        image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80',
+        tag: 'Coffee'
+      }
+    ],
+    gallery: [
+      { id: 'ssg1', url: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80', title: 'Modern Industrial Co-Working Space', category: 'common' },
+      { id: 'ssg2', url: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80', title: 'Workstation & Glass Phone Booths', category: 'common' },
+      { id: 'ssg3', url: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80', title: 'Third-Wave Coffee Micro-Roastery', category: 'cafe' },
+      { id: 'ssg4', url: 'https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=1200&q=80', title: 'Acoustic Pod Dormitories', category: 'rooms' },
+      { id: 'ssg5', url: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80', title: 'Executive Studio Suite', category: 'rooms' },
+      { id: 'ssg6', url: 'https://images.unsplash.com/photo-1510312305653-8ed496efae75?auto=format&fit=crop&w=1200&q=80', title: 'Rooftop Lawn & Event Terrace', category: 'activities' },
+    ],
+    nearbyAttractions: [
+      { name: '100 Feet Road Indiranagar Food Street', distance: '250m', description: 'Premier dining boulevard packed with cafes, cocktail bars, and boutiques' },
+      { name: 'Indiranagar Metro Station', distance: '600m', description: 'Direct purple line metro connecting to MG Road and Majestic' },
+      { name: 'Cubbon Park & Vidhana Soudha', distance: '4.8 km', description: 'Sprawling 300-acre historic lung space in the city heart' },
+      { name: 'HAL Heritage Aerospace Museum', distance: '4.2 km', description: 'Fascinating aviation museum showcasing India’s flight history' },
+    ]
+  },
+  {
+    id: 'hostel-7',
+    slug: 'himalayan-hideout',
+    name: 'Himalayan Hideout',
+    city: 'Dharamshala',
+    state: 'Himachal Pradesh',
+    location: 'Upper Bhagsu, McLeod Ganj, Dharamshala',
+    category: 'Mountain & Riverside',
+    tagline: 'Dhauladhar snow peaks, Tibetan tea rituals, and peaceful valley views',
+    shortDescription: 'Perched high in Upper Bhagsu with front-row panoramic vistas of the towering Dhauladhar snow range. Features a sunlit glasshouse library, Tibetan butter tea bar, and Triund trek base camp.',
+    fullDescription: [
+      'Himalayan Hideout sits elevated above the bustling Tibetan monastery streets of McLeod Ganj, nestled into the pine and rhododendron hills of Upper Bhagsu.',
+      'Wake up wrapped in Tibetan wool duvets as morning sunlight turns the razor-sharp Dhauladhar snow wall from rose gold to brilliant white. Our panoramic glasshouse conservatory offers peaceful work desks with views that will take your breath away.',
+      'Enjoy freshly steamed momos, ginger-lemon honey tea, and evening sound bowl meditations with resident Tibetan monks, before resting peacefully above the clouds.'
+    ],
+    coverImage: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80',
+    heroImage: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1920&q=80',
+    rating: 4.94,
+    reviewCount: 341,
+    startingPrice: 549,
+    currency: '₹',
+    phone: '+91 98765 43216',
+    whatsappNumber: '919876543216',
+    email: 'stay@himalayanhideout.com',
+    address: 'Near Shiva Cafe Trail, Upper Bhagsu Nag, McLeod Ganj, Dharamshala, Himachal Pradesh 176219',
+    checkInTime: '01:00 PM',
+    checkOutTime: '11:00 AM',
+    googleMapsUrl: 'https://maps.google.com/?q=Upper+Bhagsu+McLeod+Ganj',
+    vibeBadges: ['Snow Peak Views', 'Triund Trek Base', 'Glasshouse Library', 'Tibetan Teas'],
+    amenities: [
+      { id: 'wifi', label: '150 Mbps Fiber Wi-Fi', iconName: 'Wifi', highlight: true },
+      { id: 'view', label: 'Uninterrupted Dhauladhar Snow View', iconName: 'Sun', highlight: true },
+      { id: 'cafe', label: 'Glasshouse Cafe & Bakery', iconName: 'Coffee', highlight: true },
+      { id: 'library', label: 'Himalayan Book Library', iconName: 'BookOpen', highlight: true },
+      { id: 'hotwater', label: '24/7 Geyser Hot Water', iconName: 'ShowerHead' },
+      { id: 'lockers', label: 'Individual Wooden Lockers', iconName: 'Lock' },
+      { id: 'bonfire', label: 'Sunset Stargazing Deck', iconName: 'Flame' },
+      { id: 'laundry', label: 'Self-Serve Laundry', iconName: 'Shirt' },
+      { id: 'trekgear', label: 'Triund Trek Gear & Guides', iconName: 'Compass' },
+      { id: 'power', label: 'Full Power Backup System', iconName: 'Zap' },
+    ],
+    rooms: [
+      {
+        id: 'hh-room-1',
+        name: '6-Bed Snow Peak Dorm',
+        type: 'dorm',
+        capacity: '6 Guests',
+        beds: '6 Pine Wood Pods',
+        pricePerNight: 549,
+        description: 'Wake up directly facing the snow-capped Dhauladhar peaks. Each pod is fitted with thick feather duvets, warm fleece blankets, reading light, and power outlets.',
+        image: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Direct Snow Peak Window', 'Thermal Feather Duvets', 'Individual Reading Lamp', 'Underbed Wooden Lockers', 'Hot Showers'],
+        isPopular: true
+      },
+      {
+        id: 'hh-room-2',
+        name: '4-Bed Female Cloud Dorm',
+        type: 'dorm',
+        capacity: '4 Female Guests',
+        beds: '4 Teak Wood Bunks',
+        pricePerNight: 599,
+        description: 'Peaceful, light-filled mountain sanctuary reserved exclusively for female travellers. Includes private balcony facing the Kangra valley below.',
+        image: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Private Valley Balcony', 'Female-Only Access', 'Vanity Mirror & Hairdryer', 'Attached Heated Bathroom', 'Fast Wi-Fi'],
+      },
+      {
+        id: 'hh-room-3',
+        name: 'Dhauladhar View Deluxe Private',
+        type: 'private',
+        capacity: '2 Guests',
+        beds: '1 King Bed',
+        pricePerNight: 2299,
+        description: 'Breathtaking mountain chamber with wall-to-wall glass windows framing snow summits. Includes private stone-tiled balcony, electric heating, and tea bar.',
+        image: 'https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Wall-to-Wall Snow View', 'Private Panoramic Balcony', 'Room Heating Included', 'Ensuite Bathroom with Rain Shower', 'Complimentary Breakfast'],
+        isPopular: true
+      },
+      {
+        id: 'hh-room-4',
+        name: 'Eagle Nest Attic Penthouse',
+        type: 'private',
+        capacity: '2-3 Guests',
+        beds: '1 King Bed + 1 Daybed',
+        pricePerNight: 2899,
+        description: 'The highest room in Upper Bhagsu with timber ceiling, skylight over the bed, writing desk, and panoramic 360-degree terrace access.',
+        image: 'https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Top-Floor 360° Mountain Views', 'Skylight for Stargazing', 'Spacious Work Desk & Fiber', 'Living Area & Daybed', 'Artisanal Tea & Breakfast'],
+      }
+    ],
+    experiences: [
+      {
+        id: 'hh-exp-1',
+        title: 'Triund Ridge Day Hike & Camping',
+        description: 'Guided trek through oak and rhododendron forests up to the majestic Triund ridge (2,850m) with hot lunch and trek guides.',
+        duration: 'Full Day',
+        image: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=600&q=80',
+        tag: 'Must Do'
+      },
+      {
+        id: 'hh-exp-2',
+        title: 'Tibetan Momo & Thukpa Masterclass',
+        description: 'Learn the sacred culinary traditions of authentic Tibetan momo folding and slow-cooked thukpa soup with our local chef.',
+        duration: '2 Hours',
+        image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80',
+        tag: 'Cooking'
+      },
+      {
+        id: 'hh-exp-3',
+        title: 'Dalai Lama Temple & Monastic Walk',
+        description: 'Guided morning tour through the Tsuglagkhang Complex, spinning prayer wheels, and observing monk debate rituals.',
+        duration: '3 Hours',
+        image: 'https://images.unsplash.com/photo-1506197603052-3cc9c3a201bd?auto=format&fit=crop&w=600&q=80',
+        tag: 'Heritage'
+      },
+      {
+        id: 'hh-exp-4',
+        title: 'Sunset Singing Bowl Meditation',
+        description: 'Restorative evening sound bath using seven-metal hand-hammered Tibetan singing bowls on our panoramic deck.',
+        duration: '1 Hour',
+        image: 'https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=600&q=80',
+        tag: 'Wellness'
+      }
+    ],
+    gallery: [
+      { id: 'hhg1', url: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80', title: 'Hostel Deck & Snow Mountain View', category: 'exterior' },
+      { id: 'hhg2', url: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80', title: 'Upper Bhagsu Valley Setting', category: 'exterior' },
+      { id: 'hhg3', url: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80', title: 'Snow View Pine Dormitory', category: 'rooms' },
+      { id: 'hhg4', url: 'https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1200&q=80', title: 'Dhauladhar Deluxe Private Suite', category: 'rooms' },
+      { id: 'hhg5', url: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80', title: 'Glasshouse Conservatory Cafe', category: 'cafe' },
+      { id: 'hhg6', url: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80', title: 'Himalayan Reading Nook & Library', category: 'common' },
+    ],
+    nearbyAttractions: [
+      { name: 'Bhagsu Waterfall & Shiva Cafe', distance: '500m', description: 'Famous gushing waterfall and bohemian mountain cafe' },
+      { name: 'McLeod Ganj Main Square', distance: '1.2 km', description: 'Vibrant hub of Tibetan bazaars, handicrafts, and bakeries' },
+      { name: 'Tsuglagkhang (Dalai Lama Temple)', distance: '1.8 km', description: 'The official residence and monastery of His Holiness the Dalai Lama' },
+      { name: 'Dharamkot Bohemian Village', distance: '900m', description: 'Tranquil hippie village famous for meditation and yoga centers' },
+    ]
+  },
+  {
+    id: 'hostel-8',
+    slug: 'backpackers-paradise',
+    name: "Backpacker's Paradise",
+    city: 'Udaipur',
+    state: 'Rajasthan',
+    location: 'Lal Ghat, Lake Pichola, Udaipur',
+    category: 'Heritage & Culture',
+    tagline: 'Mirror reflections on Lake Pichola, rooftop sunsets, and royal heritage',
+    shortDescription: 'A historic waterfront haveli overlooking Lake Pichola, Jag Mandir, and the floating Lake Palace. Boasts an iconic rooftop restaurant, sunset puppet evenings, and Rajasthani hospitality.',
+    fullDescription: [
+      'Backpacker\'s Paradise puts you in front-row seats to the world\'s most romantic lake city. Located directly on the waterfront at Lal Ghat, our 120-year-old heritage haveli has welcomed travelers from across the globe for decades.',
+      'Sip morning cardamom tea on our rooftop as temple bells ring and wooden boats glide across Lake Pichola\'s shimmering glassy waters. Our haveli features authentic arched stone alcoves, jharokha reading perches, and hand-painted miniature murals.',
+      'Enjoy rooftop dining with the illuminated City Palace reflecting in the lake at night, join guided lake boat cruises, and experience the warmth of Rajasthani hospitality in a modern backpacker atmosphere.'
+    ],
+    coverImage: 'https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=1200&q=80',
+    heroImage: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1920&q=80',
+    rating: 4.96,
+    reviewCount: 540,
+    startingPrice: 649,
+    currency: '₹',
+    phone: '+91 98765 43217',
+    whatsappNumber: '919876543217',
+    email: 'namaste@backpackersparadiseudaipur.com',
+    address: '14, Lal Ghat, Behind Jagdish Temple, Udaipur, Rajasthan 313001',
+    checkInTime: '01:00 PM',
+    checkOutTime: '11:00 AM',
+    googleMapsUrl: 'https://maps.google.com/?q=Lal+Ghat+Lake+Pichola+Udaipur',
+    vibeBadges: ['Waterfront Haveli', 'Lake Pichola Views', 'Rooftop Dining', 'Sunset Boat Tours'],
+    amenities: [
+      { id: 'view', label: 'Direct Lake Pichola Waterfront', iconName: 'Waves', highlight: true },
+      { id: 'wifi', label: '100 Mbps Wi-Fi in all rooms', iconName: 'Wifi', highlight: true },
+      { id: 'rooftop', label: 'Panoramic Lake View Rooftop', iconName: 'Coffee', highlight: true },
+      { id: 'ac', label: 'Air Conditioned Dorms & Suites', iconName: 'Wind', highlight: true },
+      { id: 'hotwater', label: '24/7 Hot Showers', iconName: 'ShowerHead' },
+      { id: 'lockers', label: 'Heavy-Duty Security Lockers', iconName: 'Lock' },
+      { id: 'laundry', label: 'Same-Day Laundry Service', iconName: 'Shirt' },
+      { id: 'boat', label: 'Private Lake Cruise Bookings', iconName: 'Compass' },
+      { id: 'games', label: 'Board Games & Sunset Lounge', iconName: 'Gamepad2' },
+      { id: 'kitchen', label: 'Traditional Rajasthani Kitchen', iconName: 'Utensils' },
+    ],
+    rooms: [
+      {
+        id: 'bp-room-1',
+        name: '6-Bed Lakeview Mixed Dorm',
+        type: 'dorm',
+        capacity: '6 Guests',
+        beds: '6 Teak Wood Bunks',
+        pricePerNight: 649,
+        description: 'Wake to sunlight reflecting off Lake Pichola. Bunk beds feature carved Rajasthani woodwork, personal privacy curtains, reading lights, and individual lockable storage.',
+        image: 'https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Direct Lake Pichola View', 'Air Conditioned', 'Individual Privacy Curtains', 'Secure Metal Lockers', 'Attached Modern Bathroom'],
+        isPopular: true
+      },
+      {
+        id: 'bp-room-2',
+        name: '4-Bed Female Mewar Dorm',
+        type: 'dorm',
+        capacity: '4 Female Guests',
+        beds: '4 Royal Bunk Pods',
+        pricePerNight: 699,
+        description: 'An elegant lakeside room reserved for solo female adventurers. Decorated with traditional Mewari miniature motifs, vanity mirrors, and luxury cotton linens.',
+        image: 'https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Female-Only Access', 'Lake View Balcony', 'Vanity Mirror Station', 'Keycard Access Control', 'Climate Controlled AC'],
+      },
+      {
+        id: 'bp-room-3',
+        name: 'Lake Palace View Heritage Private',
+        type: 'private',
+        capacity: '2 Guests',
+        beds: '1 Carved Four-Poster King Bed',
+        pricePerNight: 2599,
+        description: 'Direct, unobstructed view of the floating Taj Lake Palace and Jag Mandir island. Features antique jharokha bay window seating and ensuite marble bathroom.',
+        image: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Private Jharokha Window on Lake', 'Four-Poster Teak King Bed', 'Ensuite Marble Bathroom with Shower', 'Electric Kettle & Chai Selection', 'Complimentary Breakfast'],
+        isPopular: true
+      },
+      {
+        id: 'bp-room-4',
+        name: 'Royal Jag Mandir Terrace Suite',
+        type: 'private',
+        capacity: '2-3 Guests',
+        beds: '1 King Bed + 1 Daybed',
+        pricePerNight: 3399,
+        description: 'Our crown jewel suite with private step-out rooftop terrace directly overlooking the serene water. Perfect for watching sunset colors and city illuminations.',
+        image: 'https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=800&q=80',
+        amenities: ['Private Step-Out Lake Terrace', '360° View of Lake & Palaces', 'Plush Sofa Seating & Writing Desk', 'High-Speed Fiber Wi-Fi', 'Complimentary Sunset High Tea'],
+      }
+    ],
+    experiences: [
+      {
+        id: 'bp-exp-1',
+        title: 'Sunset Lake Pichola Wooden Boat Cruise',
+        description: 'Private wooden boat journey gliding past City Palace ghats, Taj Lake Palace, and Jag Mandir island during the golden hour.',
+        duration: '1 Hour (5:15 PM)',
+        image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80',
+        tag: 'Highlight'
+      },
+      {
+        id: 'bp-exp-2',
+        title: 'Udaipur Heritage Ghats & Alleyways Walk',
+        description: 'Explore the narrow medieval lanes behind Jagdish temple, visiting hidden artist studios, spice shops, and bathing ghats.',
+        duration: '2.5 Hours',
+        image: 'https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=600&q=80',
+        tag: 'Culture'
+      },
+      {
+        id: 'bp-exp-3',
+        title: 'Traditional Mewari Miniature Painting Workshop',
+        description: 'Learn the ancient art of single-hair brush miniature painting on handmade paper from a local master artist.',
+        duration: '2 Hours',
+        image: 'https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=600&q=80',
+        tag: 'Artisan'
+      },
+      {
+        id: 'bp-exp-4',
+        title: 'Rooftop Folk Dance & Puppet Performance',
+        description: 'Intimate evening of traditional Rajasthani Kalbelia dance, soulful sarangi melodies, and string puppet storytelling on our terrace.',
+        duration: '1.5 Hours (8:00 PM)',
+        image: 'https://images.unsplash.com/photo-1510312305653-8ed496efae75?auto=format&fit=crop&w=600&q=80',
+        tag: 'Folk Show'
+      }
+    ],
+    gallery: [
+      { id: 'bpg1', url: 'https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=1200&q=80', title: 'Lakeside Haveli on Lake Pichola', category: 'exterior' },
+      { id: 'bpg2', url: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80', title: 'Lake Pichola Sunset View', category: 'exterior' },
+      { id: 'bpg3', url: 'https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=1200&q=80', title: 'Lake View Teak Dormitory', category: 'rooms' },
+      { id: 'bpg4', url: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80', title: 'Lake Palace View Private Heritage Room', category: 'rooms' },
+      { id: 'bpg5', url: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80', title: 'Waterfront Rooftop Restaurant', category: 'cafe' },
+      { id: 'bpg6', url: 'https://images.unsplash.com/photo-1510312305653-8ed496efae75?auto=format&fit=crop&w=1200&q=80', title: 'Evening Rooftop Sunset Gatherings', category: 'activities' },
+    ],
+    nearbyAttractions: [
+      { name: 'City Palace Complex & Museum', distance: '350m', description: 'Rajasthan’s largest palace complex perched over Lake Pichola' },
+      { name: 'Jagdish Temple', distance: '120m', description: 'Intricately carved 17th-century Hindu temple with grand stone steps' },
+      { name: 'Bagore Ki Haveli & Museum', distance: '150m', description: 'Waterfront haveli renowned for evening Dharohar cultural dances' },
+      { name: 'Sajjangarh (Monsoon Palace)', distance: '8.5 km', description: 'Hilltop fairytale palace with breathtaking sunset views over Udaipur lakes' },
+    ]
+  }
+];
+
+export const AGENCY_SERVICES = [
+  {
+    id: 'custom-design',
+    title: 'Custom Hostel Websites',
+    description: 'Bespoke, brand-tailored websites designed specifically for backpacker stays, boutique lodges, and youth hostels. No cookie-cutter templates.',
+    icon: 'Layout',
+    tag: 'Core Offering'
+  },
+  {
+    id: 'room-showcase',
+    title: 'Room & Bed Showcases',
+    description: 'Interactive dorm bunk pods and private room cards displaying capacity, bed specs, amenities, and instant room-specific WhatsApp enquiry buttons.',
+    icon: 'BedDouble',
+    tag: 'High Conversion'
+  },
+  {
+    id: 'whatsapp-direct',
+    title: 'WhatsApp Direct Enquiries',
+    description: 'Pre-formatted click-to-chat links for room bookings, group takeovers, and general questions. Turn clicks into direct bookings with zero 18-25% OTA commissions.',
+    icon: 'MessageCircle',
+    tag: 'Commission Free'
+  },
+  {
+    id: 'mobile-first',
+    title: 'Mobile-Responsive UX',
+    description: '85%+ of hostel travellers browse and book stays on mobile phones. Every page, photo gallery, and button is tested and optimized for one-thumb speed.',
+    icon: 'Smartphone',
+    tag: 'Essential'
+  },
+  {
+    id: 'seo-local',
+    title: 'Local SEO & Google Maps',
+    description: 'Optimized schema markup, rich meta tags, local area discovery, and Google Maps integration so travellers searching your destination find you first.',
+    icon: 'Search',
+    tag: 'Organic Traffic'
+  },
+  {
+    id: 'property-gallery',
+    title: 'Immersive Visual Galleries',
+    description: 'Categorized high-resolution photo galleries with smooth lightbox modals highlighting exterior vibes, social lounges, cafes, and authentic rooms.',
+    icon: 'Camera',
+    tag: 'Visual Storytelling'
+  },
+  {
+    id: 'experiences-local',
+    title: 'Experiences & Activities Hub',
+    description: 'Feature treks, sunrise yoga, city bicycle tours, and nightly bonfires to showcase your hostel community atmosphere and boost guest excitement.',
+    icon: 'Compass',
+    tag: 'Vibe Showcase'
+  },
+  {
+    id: 'maintenance-support',
+    title: 'Hosting & Care Support',
+    description: 'Lightning-fast hosting, SSL security certificates, monthly photo/price updates, and dependable maintenance so you can focus on welcoming guests.',
+    icon: 'ShieldCheck',
+    tag: 'Peace of Mind'
+  }
+];
+
+export const HOW_IT_WORKS_STEPS = [
+  {
+    step: '01',
+    title: 'Understand Your Property & Vibe',
+    description: 'We learn about your hostel’s unique character, your target travellers, room layouts, local experiences, and your current OTA commission pain points.',
+    badge: 'Discovery'
+  },
+  {
+    step: '02',
+    title: 'Design Your Custom Brand Identity',
+    description: 'We craft an editorial, boutique website design tailored to your destination (mountains, beach, heritage, or city) with curated typography and rich imagery.',
+    badge: 'Design'
+  },
+  {
+    step: '03',
+    title: 'Develop, Test & Launch',
+    description: 'We build a blazing-fast, mobile-first website with automated WhatsApp enquiry flows, photo lightboxes, Google Maps, and SEO optimization.',
+    badge: 'Engineering'
+  },
+  {
+    step: '04',
+    title: 'Start Receiving Direct WhatsApp Enquiries',
+    description: 'Travellers land on your site, explore your property, fall in love with the vibe, and chat directly with your reception to book with 0% middleman fees.',
+    badge: 'Growth'
+  }
+];
+
+export const AGENCY_STATS = [
+  { label: 'Saved on OTA Commissions', value: '18% - 25%', description: 'Keep 100% of your booking revenue' },
+  { label: 'Higher Direct Conversion', value: '+42%', description: 'Travellers prefer instant WhatsApp answers' },
+  { label: 'Mobile Optimized', value: '100%', description: 'Flawless performance on all smartphones' },
+  { label: 'Turnaround Time', value: '7-10 Days', description: 'From initial call to live website' },
+];
+
